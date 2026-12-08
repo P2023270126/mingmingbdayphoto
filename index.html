@@ -245,10 +245,12 @@ dialog { background: var(--paper); }
 #journey #browse {animation:album-highlight 1.8s ease-in-out infinite}
 @keyframes album-highlight {
   0%, 100% {
+    transform: scale(1);
     border-color: #8f570b;
     box-shadow: 0 2px 0 #8f570b;
   }
   50% {
+    transform: scale(0.94);
     border-color: #e00000;
     box-shadow: 0 2px 0 #b00000, 0 0 0 3px rgba(224, 0, 0, 0.35);
   }
