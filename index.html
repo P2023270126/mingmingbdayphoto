@@ -213,7 +213,7 @@ dialog { background: var(--paper); }
   line-height: 1;
 }
 #journey .controls {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:0 0 9px}
-#journey #browse {background:#ffca35;color:#162c3b;border:2px solid #8f570b;font-weight:850;box-shadow:0 2px 0 #8f570b}
+#journey #browse {background:#ffca35;color:#162c3b;border:3px solid #8f570b;font-weight:850;box-shadow:0 2px 0 #8f570b}
 #journey .stage {height:clamp(390px,calc(100svh - 192px),720px)}
 #journey .world {top:76%}
 .stop-frame {position:absolute;inset:2% 3% 38%;z-index:7;display:grid;place-items:center;pointer-events:none;perspective:650px}
@@ -244,12 +244,16 @@ dialog { background: var(--paper); }
 }
 #journey #browse {animation:album-highlight 1.8s ease-in-out infinite}
 @keyframes album-highlight {
-  50% {background:#ffe88a;box-shadow:0 2px 0 #8f570b,0 0 0 4px #ffca3570}
+  0%, 100% {
+    border-color: #8f570b;
+    box-shadow: 0 2px 0 #8f570b;
+  }
+  50% {
+    border-color: #e00000;
+    box-shadow: 0 2px 0 #b00000, 0 0 0 3px rgba(224, 0, 0, 0.35);
+  }
 }
-@media(prefers-reduced-motion:reduce) {
-  #journey #browse {animation:none}
-}
-.journey-progress {position:relative;margin:14px 19px 8px;height:38px;display:flex;align-items:center}
+.journey-progress {position:relative;margin:14px 26px 8px;height:52px;display:flex;align-items:center}
 .journey-progress progress {display:block;margin:0;width:100%;height:10px}
 .progress-head {position:absolute;left:var(--journey-position,0%);top:50%;transform:translate(-50%,-50%);pointer-events:none}
 .progress-head img {display:block;width:38px;height:38px;object-fit:contain;animation:head-shake .7s ease-in-out infinite alternate}
