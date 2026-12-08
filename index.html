@@ -249,7 +249,7 @@ dialog { background: var(--paper); }
 @media(prefers-reduced-motion:reduce) {
   #journey #browse {animation:none}
 }
-.journey-progress {position:relative;margin:14px 26px 8px;height:52px;display:flex;align-items:center}
+.journey-progress {position:relative;margin:14px 19px 8px;height:38px;display:flex;align-items:center}
 .journey-progress progress {display:block;margin:0;width:100%;height:10px}
 .progress-head {position:absolute;left:var(--journey-position,0%);top:50%;transform:translate(-50%,-50%);pointer-events:none}
 .progress-head img {display:block;width:38px;height:38px;object-fit:contain;animation:head-shake .7s ease-in-out infinite alternate}
@@ -597,7 +597,7 @@ function render() {
   $('progress').value = position / finish;
   $('journeyProgress').style.setProperty('--journey-position', (position / finish * 100) + '%');
   const count = Math.min(bundledPhotos.length, Math.floor(position / step));
-  const status = position === finish ? '多謝大家參加 Ming Ming 生日會！' :
+  const status = position === finish ? '😘😘😘😘😘😘' :
     count + ' / ' + bundledPhotos.length + ' 張相片';
   if ($('status').textContent !== status) $('status').textContent = status;
 }
